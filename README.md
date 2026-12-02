@@ -27,8 +27,22 @@ This repository contains my solutions to five mandatory HackerRank Algorithmic P
 4. [Compare the Triplets](./Compare-the-Triplets/)
 5. [Sparse Arrays](./Sparse-Arrays/)
 
-## Screenshots
-Accepted submission screenshots and HackerRank badge screenshots will be added here.
+## Accepted Submissions
+
+### 1. Diagonal Difference
+![Diagonal Difference](./Diagonal-Difference/01-result.png)
+
+### 2. Dynamic Array
+![Dynamic Array](./Dynamic-Array/02-result.png)
+
+### 3. Time Conversion
+![Time Conversion](./Time-Conversion/03-result.png)
+
+### 4. Compare the Triplets
+![Compare the Triplets](./Compare-the-Triplets/04-result.png)
+
+### 5. Sparse Arrays
+![Sparse Arrays](./Sparse-Arrays/05-result.png)
 
 ## Language
 C
