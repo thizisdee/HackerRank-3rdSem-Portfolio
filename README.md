@@ -8,7 +8,7 @@
 This repository contains my solutions to five mandatory HackerRank Algorithmic Problem-Solving challenges using C.
 
 ## HackerRank Profile
-[Add your HackerRank profile URL here]
+[My HackerRank Profile](https://www.hackerrank.com/profile/sdeekshi9595)
 
 ## Problems and Complexity Analysis
 
@@ -46,3 +46,7 @@ This repository contains my solutions to five mandatory HackerRank Algorithmic P
 
 ## Language
 C
+
+## HackerRank Badge
+
+![3-Star Problem Solving Badge](./Badges/problem-solving-3-stars.png)
